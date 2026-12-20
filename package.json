@@ -1,0 +1,9 @@
+{
+  "name": "van-dao-truong-sinh-online",
+  "version": "1.0.0",
+  "description": "Vấn Đạo Trường Sinh - server đăng nhập, chat, xếp hạng, boss thế giới, gia tộc",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
